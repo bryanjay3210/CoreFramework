@@ -8,8 +8,6 @@ out
 
 # Environment
 .env
-.env.local
-.env.*.local
 
 # Prisma
 prisma/*.db
